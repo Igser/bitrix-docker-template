@@ -1,0 +1,23 @@
+# Bitrix sources and runtime data
+www/*
+!www/.gitkeep
+
+# Container logs
+logs/*/*
+!logs/*/.gitkeep
+
+# DB initialization extras (kept directory only)
+percona/init/*
+!percona/init/.gitkeep
+
+# Environment with secrets
+.env
+
+# IDE / editors
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
